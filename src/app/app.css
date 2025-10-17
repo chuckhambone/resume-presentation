@@ -1,0 +1,69 @@
+.main {
+        border: blue;
+        border-width: 1000;
+        color: blue;
+        width: 50%;
+        text-align: center;
+}
+
+.apptitle {
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 14px;
+        font-weight: 1000;
+        color: blue;
+        width: 50%;
+        text-align: center;
+}
+
+.component {
+        color: rgb(212,0,255);
+        text-align: center;
+        font-weight: 1000;
+        display: block
+}
+
+.table {
+        width: 500px;
+}
+
+.background-full-opacity {
+        opacity: 1;
+        transition: opacity 0.5s ease-in-out; /* Adjust duration and timing function */
+}
+
+.background-faded {
+        opacity: 0; /* Or a lower value like 0.3 for partial fade */
+        transition: opacity 0.5s ease-in-out;
+}
+
+/* .app-container {
+min-height: 100vh; 
+transition: opacity 0.1s ease-in-out; 
+background-size: cover;
+background-position: center center;
+background-repeat: no-repeat;
+} */
+
+.app-container {
+        min-height: 100vh; /* Ensure the container covers the full viewport height */
+        transition: opacity 0.1s ease-in-out; /* Adjust duration and timing function */
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+}
+
+.home-background {
+  background-image: url('../../public/images/banner-images/banner-image-1.jpg');
+  transition: opacity 0.1s ease-in-out; /* Adjust duration and timing function */
+  min-height: 100vh; /* Ensure the container covers the full viewport height */
+  background-position: center center;
+  background-size: cover;
+}
+
+.other-background {
+  background-image: url('../../public/images/Bike-Ride.png');
+  transition: opacity 0.1s ease-in-out; /* Adjust duration and timing function */
+  min-height: 100vh; /* Ensure the container covers the full viewport height */
+  background-position: center center;
+  background-size: cover;
+}
